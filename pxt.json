@@ -1,0 +1,12 @@
+{
+  "name": "microbit-bluetooth-uart",
+  "version": "0.0.1",
+  "description": "Simple Bluetooth UART for micro:bit",
+  "dependencies": {
+    "core": "*",
+    "bluetooth": "*"
+  },
+  "files": [
+    "main.ts"
+  ]
+}
